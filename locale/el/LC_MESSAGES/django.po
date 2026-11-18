@@ -1,0 +1,162 @@
+# Greek translation of the CanRisk web tool.
+# Copyright (C) 2026 University of Cambridge
+# This file is distributed under the same license as the CanRisk package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: CanRisk\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 12:00+0000\n"
+"PO-Revision-Date: 2026-11-18 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: bws/cancer.py:117
+msgid "Please note the following rules for breast cancer pathology data: (1) if an individual's ER status is unspecified, no pathology information for that individual will be taken into account in the calculation; (2) if a breast cancer is ER positive, no other pathology information for that individual will be taken into account in the calculation; (3) if a breast cancer is ER negative, information on PR and HER2 are only employed jointly: i.e. either the cancer is triple negative (ER-/PR-/HER2-) or it's not (i.e. ER-/PR-/HER2+ or ER-/PR+/HER2- or ER-/PR+/HER2+), no other options are considered; and (4) an individual's CK14 and CK5/6 status will only be taken into account in the calculation if both CK14 and CK5/6 are specified and the breast cancer is triple negative (ER negative, PR negative and HER2 negative). "
+msgstr "Λάβετε υπόψη τους ακόλουθους κανόνες για τα δεδομένα παθολογοανατομίας του καρκίνου του μαστού: (1) εάν η κατάσταση ER ενός ατόμου δεν έχει καθοριστεί, δεν θα ληφθούν υπόψη στον υπολογισμό πληροφορίες παθολογοανατομίας για το άτομο αυτό· (2) εάν ένας καρκίνος του μαστού είναι ER θετικός, δεν θα ληφθούν υπόψη στον υπολογισμό άλλες πληροφορίες παθολογοανατομίας για το άτομο αυτό· (3) εάν ένας καρκίνος του μαστού είναι ER αρνητικός, οι πληροφορίες για PR και HER2 χρησιμοποιούνται μόνο από κοινού: δηλ. είτε ο καρκίνος είναι τριπλά αρνητικός (ER-/PR-/HER2-) είτε δεν είναι (δηλ. ER-/PR-/HER2+ ή ER-/PR+/HER2- ή ER-/PR+/HER2+), και δεν εξετάζονται άλλες επιλογές· και (4) η κατάσταση CK14 και CK5/6 ενός ατόμου θα ληφθεί υπόψη στον υπολογισμό μόνο εάν έχουν καθοριστεί και το CK14 και το CK5/6 και ο καρκίνος του μαστού είναι τριπλά αρνητικός (ER αρνητικός, PR αρνητικός και HER2 αρνητικός). "
+
+#: bws/cancer.py:134
+#, python-format
+msgid "Incomplete data record in the pedigree: family member \"%(id)s\" has an unspecified ER status, but another pathology parameter (PR, HER2, CK14 or CK5/6) has been specified. %(rules)s As a result, this individual's pathology information will not be taken into account in this case."
+msgstr "Ελλιπής καταχώριση δεδομένων στο γενεαλογικό δέντρο: το μέλος της οικογένειας \"%(id)s\" έχει μη καθορισμένη κατάσταση ER, αλλά έχει καθοριστεί άλλη παράμετρος παθολογοανατομίας (PR, HER2, CK14 ή CK5/6). %(rules)s Ως αποτέλεσμα, οι πληροφορίες παθολογοανατομίας αυτού του ατόμου δεν θα ληφθούν υπόψη στην περίπτωση αυτή."
+
+#: bws/cancer.py:144
+#, python-format
+msgid "Incomplete data record in the pedigree: family member \"%(id)s\" has a breast cancer pathology where PR status is specified but HER2 status is unspecified (or vice versa). %(rules)sAs a result, PR and HER2 status will not be taken into account in this case."
+msgstr "Ελλιπής καταχώριση δεδομένων στο γενεαλογικό δέντρο: το μέλος της οικογένειας \"%(id)s\" έχει παθολογοανατομία καρκίνου του μαστού όπου η κατάσταση PR έχει καθοριστεί αλλά η κατάσταση HER2 δεν έχει καθοριστεί (ή αντίστροφα). %(rules)sΩς αποτέλεσμα, η κατάσταση PR και HER2 δεν θα ληφθεί υπόψη στην περίπτωση αυτή."
+
+#: bws/cancer.py:153
+#, python-format
+msgid "Incomplete data record in the pedigree: family member \"%(id)s\" has a breast cancer pathology where only CK14 or CK5/6 status has been specified. %(rules)s As a result, CK14 and CK5/6 status will not be taken into account in this case."
+msgstr "Ελλιπής καταχώριση δεδομένων στο γενεαλογικό δέντρο: το μέλος της οικογένειας \"%(id)s\" έχει παθολογοανατομία καρκίνου του μαστού όπου έχει καθοριστεί μόνο η κατάσταση CK14 ή CK5/6. %(rules)s Ως αποτέλεσμα, η κατάσταση CK14 και CK5/6 δεν θα ληφθεί υπόψη στην περίπτωση αυτή."
+
+#: bws/cancer.py:162
+#, python-format
+msgid "Incomplete data record in your pedigree: family member \"%(id)s\" has a breast cancer pathology where CK14 or CK5/6 status is specified but the breast cancer pathology is not triple negative (ER negative, PR negative and HER2 negative). %(rules)s As a result, CK14 and CK5/6 status will not be taken into account in this case."
+msgstr "Ελλιπής καταχώριση δεδομένων στο γενεαλογικό σας δέντρο: το μέλος της οικογένειας \"%(id)s\" έχει παθολογοανατομία καρκίνου του μαστού όπου η κατάσταση CK14 ή CK5/6 έχει καθοριστεί, αλλά η παθολογοανατομία του καρκίνου του μαστού δεν είναι τριπλά αρνητική (ER αρνητικός, PR αρνητικός και HER2 αρνητικός). %(rules)s Ως αποτέλεσμα, η κατάσταση CK14 και CK5/6 δεν θα ληφθεί υπόψη στην περίπτωση αυτή."
+
+#: bws/cancer.py:172
+#, python-format
+msgid "Incomplete data record in your pedigree: family member \"%(id)s\" has a breast cancer pathology that is ER positive, where an additional pathology parameter (PR, HER2, CK14 or CK5/6) has been specified. %(rules)s As a result, only ER positive status will be taken into account in this case."
+msgstr "Ελλιπής καταχώριση δεδομένων στο γενεαλογικό σας δέντρο: το μέλος της οικογένειας \"%(id)s\" έχει παθολογοανατομία καρκίνου του μαστού που είναι ER θετική, όπου έχει καθοριστεί μια επιπλέον παράμετρος παθολογοανατομίας (PR, HER2, CK14 ή CK5/6). %(rules)s Ως αποτέλεσμα, μόνο η θετική κατάσταση ER θα ληφθεί υπόψη στην περίπτωση αυτή."
+
+#: bws/cancer.py:210
+#, python-format
+msgid "Family member \"%(id)s\" has been assigned an invalid genetic test type. It must be specified with '0' for untested, 'S' for mutation search or 'T' for direct gene test."
+msgstr "Στο μέλος της οικογένειας \"%(id)s\" έχει αποδοθεί μη έγκυρος τύπος γενετικού ελέγχου. Πρέπει να καθορίζεται με '0' για μη ελεγμένο, 'S' για αναζήτηση μετάλλαξης ή 'T' για άμεσο γονιδιακό έλεγχο."
+
+#: bws/cancer.py:219
+#, python-format
+msgid "Family member \"%(id)s\" has been assigned an invalid genetic test result. Genetic test results must be '0' for untested, 'N' for no mutation, 'P' mutation detected."
+msgstr "Στο μέλος της οικογένειας \"%(id)s\" έχει αποδοθεί μη έγκυρο αποτέλεσμα γενετικού ελέγχου. Τα αποτελέσματα γενετικού ελέγχου πρέπει να είναι '0' για μη ελεγμένο, 'N' για απουσία μετάλλαξης, 'P' για ανίχνευση μετάλλαξης."
+
+#: bws/cancer.py:225
+#, python-format
+msgid "Family member \"%(id)s\" has had a genetic test but the corresponding test result has not been specified."
+msgstr "Το μέλος της οικογένειας \"%(id)s\" έχει υποβληθεί σε γενετικό έλεγχο, αλλά δεν έχει καθοριστεί το αντίστοιχο αποτέλεσμα του ελέγχου."
+
+#: bws/cancer.py:230
+#, python-format
+msgid "Family member \"%(id)s\" has been assigned a genetic test result, but the corresponding genetic test type has not been specified."
+msgstr "Στο μέλος της οικογένειας \"%(id)s\" έχει αποδοθεί αποτέλεσμα γενετικού ελέγχου, αλλά δεν έχει καθοριστεί ο αντίστοιχος τύπος γενετικού ελέγχου."
+
+#: bws/cancer.py:371
+#, python-format
+msgid "Family member \"%(id)s\" has an age at cancer diagnosis (%(ctype)s) specified as %(dage)s. Age at cancer diagnosis must be set to '0' for unaffected, 'AU' for affected at unknown age, or specified with an integer in the range 1-%(max_age)s."
+msgstr "Το μέλος της οικογένειας \"%(id)s\" έχει ηλικία κατά τη διάγνωση καρκίνου (%(ctype)s) που έχει καθοριστεί ως %(dage)s. Η ηλικία κατά τη διάγνωση καρκίνου πρέπει να ορίζεται σε '0' για μη προσβεβλημένο, 'AU' για προσβεβλημένο σε άγνωστη ηλικία ή να καθορίζεται με ακέραιο αριθμό στο εύρος 1-%(max_age)s."
+
+#: bws/cancer.py:380
+#, python-format
+msgid "Family member \"%(id)s\" has been assigned an age at cancer diagnosis that exceeds age at last follow up. An age at cancer diagnosis must not exceed an age at last follow up."
+msgstr "Στο μέλος της οικογένειας \"%(id)s\" έχει αποδοθεί ηλικία κατά τη διάγνωση καρκίνου που υπερβαίνει την ηλικία κατά την τελευταία παρακολούθηση. Η ηλικία κατά τη διάγνωση καρκίνου δεν πρέπει να υπερβαίνει την ηλικία κατά την τελευταία παρακολούθηση."
+
+#: bws/cancer.py:387
+#, python-format
+msgid "Family member \"%(id)s\" is male but has been assigned an ovarian cancer diagnosis."
+msgstr "Το μέλος της οικογένειας \"%(id)s\" είναι άνδρας, αλλά του έχει αποδοθεί διάγνωση καρκίνου των ωοθηκών."
+
+#: bws/cancer.py:393
+#, python-format
+msgid "Family member \"%(id)s\" is female but has been assigned an prostate cancer diagnosis."
+msgstr "Το μέλος της οικογένειας \"%(id)s\" είναι γυναίκα, αλλά της έχει αποδοθεί διάγνωση καρκίνου του προστάτη."
+
+#: bws/cancer.py:401
+#, python-format
+msgid "Family member \"%(id)s\" has been diagnosed with cancer but has no year of birth specified. All family members with cancer must have a valid year of birth. If an affected family member's year of birth is unknown, it is always better to provide some estimate of it so that risks are not underestimated."
+msgstr "Το μέλος της οικογένειας \"%(id)s\" έχει διαγνωστεί με καρκίνο, αλλά δεν έχει καθοριστεί έτος γέννησης. Όλα τα μέλη της οικογένειας με καρκίνο πρέπει να έχουν έγκυρο έτος γέννησης. Εάν το έτος γέννησης ενός προσβεβλημένου μέλους της οικογένειας είναι άγνωστο, είναι πάντα προτιμότερο να δοθεί μια εκτίμησή του, ώστε να μην υποεκτιμηθούν οι κίνδυνοι."
+
+#: bws/cancer.py:414 bws/cancer.py:425
+#, python-format
+msgid "Family member \"%(id)s\" has had contralateral breast cancer, but the age at diagnosis of the first breast cancer is missing."
+msgstr "Το μέλος της οικογένειας \"%(id)s\" έχει εμφανίσει ετερόπλευρο καρκίνο του μαστού, αλλά λείπει η ηλικία κατά τη διάγνωση του πρώτου καρκίνου του μαστού."
+
+#: bws/cancer.py:418
+#, python-format
+msgid "Family member \"%(id)s\" has had contralateral breast cancer, but the age at diagnosis of the first breast cancer exceeds that of the second breast cancer."
+msgstr "Το μέλος της οικογένειας \"%(id)s\" έχει εμφανίσει ετερόπλευρο καρκίνο του μαστού, αλλά η ηλικία κατά τη διάγνωση του πρώτου καρκίνου του μαστού υπερβαίνει εκείνη του δεύτερου καρκίνου του μαστού."
+
+#: bws/exceptions.py:88
+msgid "Request has timed out."
+msgstr "Το χρονικό όριο του αιτήματος έληξε."
+
+#: bws/pedigree_file.py:225
+#, python-format
+msgid "year of birth and age at last follow up must be specified in order for %(id)s to be included in a calculation"
+msgstr "πρέπει να καθοριστούν το έτος γέννησης και η ηλικία κατά την τελευταία παρακολούθηση, ώστε το %(id)s να συμπεριληφθεί σε έναν υπολογισμό"
+
+#: bws/rest_api.py:147
+msgid "Mammographic Density"
+msgstr "Μαστογραφική πυκνότητα"
+
+#: bws/rest_api.py:150
+msgid "Height (cm)"
+msgstr "Ύψος (cm)"
+
+#: bws/risk_factors/bc.py:16
+msgid "Age at First Occurrence of Menstruation"
+msgstr "Ηλικία εμμηναρχής"
+
+#: bws/risk_factors/bc.py:22 bws/risk_factors/oc.py:16
+msgid "Number of Children"
+msgstr "Αριθμός παιδιών"
+
+#: bws/risk_factors/bc.py:27
+msgid "Age of First Live Birth"
+msgstr "Ηλικία κατά την πρώτη γέννηση ζώντος τέκνου"
+
+#: bws/risk_factors/bc.py:33
+msgid "Oral Contraception Usage"
+msgstr "Χρήση από του στόματος αντισύλληψης"
+
+#: bws/risk_factors/bc.py:51 bws/risk_factors/oc.py:49
+msgid "Hormone Replacement Therapy"
+msgstr "Ορμονική θεραπεία υποκατάστασης"
+
+#: bws/risk_factors/bc.py:67 bws/risk_factors/oc.py:95
+msgid "Body Mass Index"
+msgstr "Δείκτης μάζας σώματος"
+
+#: bws/risk_factors/bc.py:77
+msgid "Alcohol Intake (grams/day)"
+msgstr "Κατανάλωση αλκοόλ (γραμμάρια/ημέρα)"
+
+#: bws/risk_factors/bc.py:87
+msgid "Age of Menopause"
+msgstr "Ηλικία εμμηνόπαυσης"
+
+#: bws/risk_factors/oc.py:21
+msgid "Duration of Oral Contraception Use"
+msgstr "Διάρκεια χρήσης από του στόματος αντισύλληψης"
+
+#: bws/risk_factors/oc.py:64
+msgid "Tubal Ligation"
+msgstr "Απολίνωση σαλπίγγων"
+
+#: bws/risk_factors/oc.py:80
+msgid "Endometriosis"
+msgstr "Ενδομητρίωση"
